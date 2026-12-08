@@ -182,6 +182,11 @@ dialog .section-note { margin-right: 35px; }
 .bubble.incoming { border-radius: 12px 12px 12px 3px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
 .bubble.outgoing { margin-left: auto; border-radius: 12px 12px 3px 12px; color: #622637; background: #f3dbe2; }
 .bubble-author { display: block; margin-bottom: 4px; color: var(--accent-dark); font-weight: 720; }
+.chat-product { display: block; margin-top: 9px; overflow: hidden; border: 1px solid #e6c6d0; border-radius: 9px; background: #fff; color: var(--accent-dark); }
+.chat-product img { display: block; width: 100%; height: auto; padding: 5px 8px 0; }
+.chat-product > span { display: flex; justify-content: space-between; align-items: baseline; gap: 5px; padding: 7px 9px; font-size: 12px; font-weight: 700; }
+.chat-product:hover > span { text-decoration: underline; text-underline-offset: 3px; }
+.chat-followup { margin-top: 8px; }
 
 .selection-image { overflow: hidden; border-radius: var(--radius); background: #c9ab9d; }
 .selection-image img { display: block; width: 100%; height: auto; aspect-ratio: 1.85; object-fit: cover; object-position: center 54%; transition: transform .65s cubic-bezier(.2,.7,.25,1); }

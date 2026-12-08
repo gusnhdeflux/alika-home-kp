@@ -132,6 +132,20 @@ dialog .section-note { margin-right: 35px; }
 .calc-note { margin-top: 15px; font-size: 14px; line-height: 1.5; color: var(--muted); }
 
 .assistant-slide { margin-top: clamp(76px, 9vw, 130px); }
+.channels { margin-top: clamp(76px, 9vw, 130px); }
+.channels-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: 16px 40px; align-items: end; margin-bottom: 25px; }
+.channels-heading h2 { font: 760 clamp(32px, 3.65vw, 54px)/1.08 var(--display); letter-spacing: -.042em; }
+.channels-heading p { max-width: 46ch; color: var(--muted); line-height: 1.55; }
+.channels-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr); gap: 20px 30px; }
+.channels-grid article { padding-top: 15px; border-top: 1px solid var(--line); }
+.channels-grid h3 { font: 760 22px/1.18 var(--display); letter-spacing: -.025em; }
+.channels-grid p, .channels-grid article > a { margin-top: 9px; font-size: 15px; line-height: 1.52; }
+.channels-grid p { color: var(--muted); }
+.channels-grid article > a { display: inline-block; }
+.channels a, .tile a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 650px) {
+  .channels-heading, .channels-grid { grid-template-columns: minmax(0, 1fr); }
+}
 .assistant-heading {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(220px, .39fr);

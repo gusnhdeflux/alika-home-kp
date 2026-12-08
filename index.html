@@ -29,14 +29,17 @@
       <header class="assistant-heading">
         <div class="intro">
           <p class="section-note">Коммерческое предложение для Alika Home</p>
-          <h1 id="assistant-title">ИИ-агент в чате салона</h1>
-          <p class="intro-copy">Покупатель пишет в чат. Агент уточняет, какую мебель он ищет, подбирает варианты из каталога и отправляет их в PDF. Если нужен визит или уточнение, менеджер получает в Битрикс24 итог разговора и следующую задачу.</p>
+          <h1 id="assistant-title">ИИ-агент <span>в чате салона</span></h1>
+          <p class="intro-copy">Агент отвечает покупателю в чате, подбирает мебель из каталога и отправляет подборку в PDF. Менеджер получает итог разговора и задачу в Битрикс24.</p>
           <a class="primary" href="#selection" data-dialog="selection-preview">Посмотреть пример подборки</a>
           <p class="takeaway">Руководитель видит, какие чаты привели к визиту и заказу и где клиент ждёт ответа.</p>
         </div>
-        <div class="availability">
-          <strong>24<span>/</span>7</strong>
-          <p>Предлагаемый режим после подключения. Если цену, обивку или наличие нужно проверить, агент передаёт вопрос менеджеру.</p>
+        <div class="assistant-visual">
+          <img src="assets/chat-showroom.jpg" alt="Мебельный шоурум со светлым диваном, иллюстрация к предложению" fetchpriority="high" width="1500" height="1000">
+          <div class="availability">
+            <strong>24<span>/</span>7</strong>
+            <p>Консультации в чате после подключения</p>
+          </div>
         </div>
       </header>
 
@@ -53,7 +56,7 @@
         <li class="journey-card selection-stage" id="selection">
           <h3>Отправляет подборку в PDF</h3>
           <div class="selection-image">
-            <img src="assets/selection-sofa.jpg" alt="Светлый модульный диван в интерьере, иллюстрация к примеру подборки" fetchpriority="high" width="1200" height="800">
+            <img src="assets/selection-sofa.jpg" alt="Светлый модульный диван в интерьере, иллюстрация к примеру подборки" width="1200" height="800">
           </div>
           <div class="selection-footer">
             <p>В подборке — фото из каталога, размеры и комплектация. Цену и наличие агент указывает по доступным данным или передаёт на проверку менеджеру.</p>
@@ -82,7 +85,12 @@
       <div class="channels-grid">
         <article class="channels-direct">
           <h3>Мессенджеры, звонки и визиты</h3>
-          <p>У салона есть WhatsApp, телефон и контакт в Telegram. Проверим, какие обращения уже попадают в Битрикс24 и где менеджеры фиксируют звонки и визиты без записи.</p>
+          <ul class="channel-pills" aria-label="Контакты салона">
+            <li>WhatsApp</li>
+            <li>Telegram</li>
+            <li>Телефон</li>
+          </ul>
+          <p>Проверим, какие обращения уже попадают в Битрикс24 и где менеджеры фиксируют звонки и визиты без записи.</p>
           <a href="https://2gis.ru/kaspiysk/firm/70000001097185143" target="_blank" rel="noopener">Контакты салона в 2ГИС</a>
         </article>
         <article class="channels-site">
@@ -110,18 +118,22 @@
         <div class="analytics-funnel">
           <p class="section-note">Условный пример отчёта за неделю</p>
           <dl>
-            <div><dt>чатов</dt><dd>20</dd></div>
-            <div><dt>записей на визит</dt><dd>6</dd></div>
-            <div><dt>визита в салон</dt><dd>3</dd></div>
-            <div><dt>заказ</dt><dd>1</dd></div>
+            <div style="--stage-share: 100%"><dt>чатов</dt><dd>20</dd></div>
+            <div style="--stage-share: 30%"><dt>записей на визит</dt><dd>6</dd></div>
+            <div style="--stage-share: 15%"><dt>визита в салон</dt><dd>3</dd></div>
+            <div style="--stage-share: 5%"><dt>заказ</dt><dd>1</dd></div>
           </dl>
         </div>
-        <article class="analytics-next">
-          <h3>Кому написать сегодня</h3>
-          <p>В примере трое записались, но не пришли. Менеджер видит их сделки и может предложить другое время.</p>
-          <h3>Почему заказ отложили</h3>
-          <p>Если клиент написал «диван слишком широкий», отчёт покажет эту фразу. Менеджер сможет предложить модель поуже.</p>
-        </article>
+        <div class="analytics-next">
+          <article>
+            <h3>Кому написать сегодня</h3>
+            <p>В примере трое записались, но не пришли. Менеджер видит их сделки и может предложить другое время.</p>
+          </article>
+          <article>
+            <h3>Почему заказ отложили</h3>
+            <p>Если клиент написал «диван слишком широкий», отчёт покажет эту фразу. Менеджер сможет предложить модель поуже.</p>
+          </article>
+        </div>
       </div>
 
       <details class="reports finance" id="order">
@@ -177,13 +189,14 @@
         <div class="pilot-plan">
           <h2 id="pilot-title">Один салон, один чат</h2>
           <p class="pilot-scope">Начнём с диванов. Например, клиент спрашивает про Bon Bon. Агент отправляет подборку, а менеджер получает задачу проверить образец и согласовать визит.</p>
+          <img class="pilot-image" src="assets/pilot-fabrics.jpg" alt="Образцы мебельной ткани на подлокотнике дивана" width="900" height="600" loading="lazy">
         </div>
         <div class="pilot-measures">
           <h3>Что сравним до и после</h3>
           <ul>
-            <li>Время от первого сообщения до подборки</li>
-            <li>Долю чатов, после которых клиент пришёл в салон</li>
-            <li>Долю чатов, которые завершились заказом</li>
+            <li><strong>Время</strong><span>От первого сообщения до подборки</span></li>
+            <li><strong>Визиты</strong><span>Доля чатов, после которых клиент пришёл в салон</span></li>
+            <li><strong>Заказы</strong><span>Доля чатов, которые завершились заказом</span></li>
           </ul>
         </div>
       </div>

@@ -37,6 +37,7 @@ button { font: inherit; cursor: pointer; }
 .wordmark span { font-weight: 550; color: var(--accent-dark); margin-left: .14em; }
 .masthead nav { font-size: 14px; font-weight: 650; }
 .masthead nav a { padding-block: 10px; transition: color .2s ease; }
+.masthead nav a[href="#assistant"] { white-space: nowrap; }
 .masthead nav a:hover { color: var(--accent-dark); }
 
 .section-note { color: var(--muted); font-size: 14px; font-weight: 620; }
@@ -180,6 +181,7 @@ dialog .section-note { margin-right: 35px; }
 .bubble { position: relative; margin-top: 10px; padding: 10px; max-width: 95%; font-size: 13px; line-height: 1.4; font-weight: 550; }
 .bubble.incoming { border-radius: 12px 12px 12px 3px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
 .bubble.outgoing { margin-left: auto; border-radius: 12px 12px 3px 12px; color: #622637; background: #f3dbe2; }
+.bubble-author { display: block; margin-bottom: 4px; color: var(--accent-dark); font-weight: 720; }
 
 .selection-image { overflow: hidden; border-radius: var(--radius); background: #c9ab9d; }
 .selection-image img { display: block; width: 100%; height: auto; aspect-ratio: 1.85; object-fit: cover; object-position: center 54%; transition: transform .65s cubic-bezier(.2,.7,.25,1); }
@@ -340,8 +342,8 @@ dialog .section-note { margin-right: 35px; }
 @media (max-width: 490px) {
   .wrap { width: calc(100% - 30px); }
   .masthead-inner { min-height: 63px; }
-  .masthead-inner, .masthead nav { gap: 11px; }
-  .masthead nav { font-size: 12px; }
+  .masthead-inner, .masthead nav { gap: 8px; }
+  .masthead nav { font-size: 11px; }
   .wordmark { font-size: 19px; }
   h1 { font-size: clamp(34px, 9.6vw, 46px); margin-top: 18px; }
   .intro-copy { margin-top: 17px; font-size: 16px; }
@@ -351,8 +353,9 @@ dialog .section-note { margin-right: 35px; }
   .profit img { object-position: 70% center; }
   .profit::before { background: linear-gradient(133deg, rgb(44 15 23 / 92%), rgb(44 15 23 / 55%) 37%, transparent 78%); }
 }
-@media (max-width: 355px) {
+@media (max-width: 380px) {
   .masthead-inner, .masthead nav { gap: 8px; }
+  .masthead nav { flex-wrap: wrap; justify-content: flex-end; gap: 0 8px; }
   .masthead nav a { font-size: 11px; }
   .masthead nav a[href="#channels"] { display: none; }
 }

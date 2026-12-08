@@ -98,14 +98,12 @@ h1 {
 .tile-label { font-size: 13px; font-weight: 650; color: #f5d6dc; }
 .profit h2 { margin-top: 13px; font-size: clamp(50px, 5.2vw, 86px); font-weight: 720; line-height: .98; letter-spacing: -.071em; white-space: nowrap; font-variant-numeric: lining-nums; }
 .profit h2 span { color: #f4b9c5; font-size: .73em; }
-.profit-caption { margin-top: 13px; font-size: 16px; font-weight: 550; line-height: 1.38; }
+.profit-caption { max-width: 24ch; margin-top: 13px; font-size: 16px; font-weight: 550; line-height: 1.38; }
 .tile { padding-block: 14px 3px; min-width: 0; border-top: 1px solid var(--line); }
 .tile h2 { font-size: clamp(17px, 1.55vw, 24px); font-weight: 730; letter-spacing: -.052em; line-height: 1.15; }
 .tile p { font-size: clamp(13px, 1.06vw, 15px); line-height: 1.46; color: var(--muted); margin-top: 15px; }
-.steps { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; padding: 0; margin: 14px 0 0; list-style: none; font-size: 12px; font-weight: 620; }
-.steps li { display: flex; align-items: center; }
-.steps li:not(:last-child)::after { content: "›"; margin-inline: 4px; color: var(--accent-dark); font-size: 14px; }
-.steps li:last-child { color: var(--accent-dark); }
+.tile p + p { margin-top: 9px; }
+.tile p strong { color: var(--ink); }
 .reports { margin-bottom: 36px; border-block: 1px solid var(--line); }
 .reports summary { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 10px 0; font-size: 15px; font-weight: 700; cursor: pointer; list-style: none; transition: color .18s ease; }
 .reports summary::-webkit-details-marker { display: none; }

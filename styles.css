@@ -141,8 +141,12 @@ dialog .section-note { margin-right: 35px; }
 .channels-grid p { color: var(--muted); }
 .channels-grid article > a { display: inline-block; }
 .channels a, .tile a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+.channels-summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: 14px 40px; align-items: center; margin-top: clamp(26px, 4vw, 52px); padding: 21px 0; border-top: 1px solid var(--line); }
+.channels-summary h3 { color: var(--accent-dark); font: 760 clamp(27px, 3.25vw, 48px)/1.08 var(--display); letter-spacing: -.042em; }
+.channels-summary p { max-width: 46ch; color: var(--muted); line-height: 1.55; }
+.channels + .assistant-slide { margin-top: clamp(42px, 6vw, 88px); }
 @media (max-width: 650px) {
-  .channels-heading, .channels-grid { grid-template-columns: minmax(0, 1fr); }
+  .channels-heading, .channels-grid, .channels-summary { grid-template-columns: minmax(0, 1fr); }
 }
 .assistant-heading {
   display: grid;

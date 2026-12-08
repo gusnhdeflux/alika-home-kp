@@ -132,7 +132,6 @@ dialog .section-note { margin-right: 35px; }
 .channels-grid .channels-direct p { margin-top: 15px; }
 .channel-pills { display: flex; flex-wrap: wrap; gap: 7px; margin: 15px 0 0; padding: 0; list-style: none; }
 .channel-pills li { padding: 6px 11px; border: 1px solid #e8ced4; border-radius: 100px; background: #fff; color: var(--accent-dark); font-size: 13px; font-weight: 650; }
-.channels-grid article > a { display: inline-block; margin-top: 12px; font-size: 15px; line-height: 1.45; }
 .channels-social { background: #faf8f8; }
 .channels a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
 .channels-summary { align-items: center; margin-top: var(--channel-gap); padding-block: clamp(19px, 2.35vw, 32px); border-radius: var(--radius); background: var(--wine); }
@@ -199,8 +198,6 @@ dialog .section-note { margin-right: 35px; }
 .next-action p { margin-top: 5px; font-size: 14px; line-height: 1.5; }
 .next-action { padding: 13px 15px; border-radius: 10px; background: var(--rose); }
 .selection-dialog .breakdown { margin-top: 9px; }
-.verification-sources { margin-bottom: 32px; color: var(--muted); font-size: 13px; line-height: 1.55; }
-.verification-sources a { text-decoration: underline; text-underline-offset: 3px; }
 
 .analytics, .pilot-slide { margin-top: clamp(76px, 9vw, 130px); }
 .analytics-heading, .analytics-grid, .finance-content { display: grid; grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 43px); }
@@ -262,7 +259,7 @@ dialog .section-note { margin-right: 35px; }
 .pilot-measures li { display: grid; grid-template-columns: 67px 1fr; align-items: baseline; gap: 12px; padding: 12px; border-radius: 9px; background: #ffffff10; font-size: 14px; line-height: 1.4; }
 .pilot-measures li strong { color: #f5cad5; font: 760 16px/1.2 var(--display); }
 
-.implementation { margin-block: clamp(56px, 7vw, 100px) 25px; }
+.implementation { margin-block: clamp(56px, 7vw, 100px) 45px; }
 .implementation-heading { display: grid; grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); align-items: start; gap: 14px 28px; margin-bottom: clamp(20px, 2.4vw, 34px); }
 .implementation h2 { font: 760 clamp(32px, 4vw, 57px)/1.08 var(--display); letter-spacing: -.042em; }
 .implementation-heading p { max-width: 46ch; color: var(--muted); line-height: 1.55; }

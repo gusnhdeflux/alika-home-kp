@@ -205,10 +205,6 @@ dialog .section-note { margin-right: 35px; }
 .pilot-steps li > span { flex: none; width: 15px; padding-top: 2px; color: #ffd5df; font: 720 15px/1.26 var(--display); }
 .pilot-steps h3 { font: 780 18px/1.26 var(--display); }
 .pilot-steps p { margin-top: 4px; max-width: 42ch; color: #f7dce3; font-size: 14px; line-height: 1.48; }
-.pilot-contact { display: inline-flex; align-items: center; gap: 10px; padding: 11px 16px 11px 19px; min-height: 49px; border-radius: 100px; color: #60283b; background: #fff6f8; font-size: 14px; font-weight: 720; transition: background .18s ease; }
-.pilot-contact span { font-size: 22px; line-height: 1; }
-.pilot-contact:hover, .pilot-contact:active { background: #ffdae4; }
-.pilot-contact:focus-visible { outline-color: #ffcfdb; }
 .pilot-next { max-width: 42ch; margin-top: 12px; color: #f7dce3; font-size: 14px; line-height: 1.48; }
 
 .upsell { overflow: hidden; min-width: 0; padding: clamp(20px, 3vw, 43px); border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }

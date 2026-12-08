@@ -1,5 +1,3 @@
-const reports = document.querySelector('#reports');
-
 for (const link of document.querySelectorAll('[data-dialog]')) {
   link.addEventListener('click', (event) => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -7,10 +5,6 @@ for (const link of document.querySelectorAll('[data-dialog]')) {
     document.getElementById(link.dataset.dialog).showModal();
   });
 }
-
-document.querySelector('nav a[href="#reports"]').addEventListener('click', () => {
-  reports.open = true;
-});
 
 for (const dialog of document.querySelectorAll('dialog')) {
   dialog.addEventListener('click', (event) => {

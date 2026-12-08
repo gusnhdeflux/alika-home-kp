@@ -262,6 +262,24 @@ dialog .section-note { margin-right: 35px; }
 .pilot-measures li { display: grid; grid-template-columns: 67px 1fr; align-items: baseline; gap: 12px; padding: 12px; border-radius: 9px; background: #ffffff10; font-size: 14px; line-height: 1.4; }
 .pilot-measures li strong { color: #f5cad5; font: 760 16px/1.2 var(--display); }
 
+.implementation { margin-block: clamp(56px, 7vw, 100px) 25px; }
+.implementation-heading { display: grid; grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); align-items: start; gap: 14px 28px; margin-bottom: clamp(20px, 2.4vw, 34px); }
+.implementation h2 { font: 760 clamp(32px, 4vw, 57px)/1.08 var(--display); letter-spacing: -.042em; }
+.implementation-heading p { max-width: 46ch; color: var(--muted); line-height: 1.55; }
+.implementation-grid { display: grid; grid-template-columns: minmax(0, 1.13fr) minmax(0, .87fr) minmax(0, 1fr); gap: clamp(12px, 1.6vw, 23px); }
+.implementation-card { padding: clamp(18px, 2.4vw, 34px); border: 1px solid var(--line); border-radius: var(--radius); }
+.implementation-price { background: var(--rose); }
+.implementation-card h3, .implementation-start h3 { font: 760 19px/1.2 var(--display); letter-spacing: -.022em; }
+.implementation-card p:not(.implementation-value) { max-width: 37ch; margin-top: 12px; color: var(--muted); line-height: 1.55; }
+.implementation-value { margin-top: 13px; font: 780 clamp(29px, 3.2vw, 48px)/1.08 var(--display); letter-spacing: -.045em; }
+.implementation-price .implementation-value { color: var(--accent-dark); }
+.implementation-value small { font-size: .58em; font-weight: 720; }
+.implementation-start { display: grid; grid-template-columns: minmax(140px, .34fr) minmax(0, 1fr); gap: 8px 26px; align-items: baseline; margin-top: 21px; padding-block: 15px; border-block: 1px solid var(--line); }
+.implementation-start p { max-width: 76ch; color: var(--muted); font-size: 15px; line-height: 1.55; }
+@media (max-width: 700px) {
+  .implementation-heading, .implementation-grid, .implementation-start { grid-template-columns: minmax(0, 1fr); }
+}
+
 @keyframes rise {
   from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }

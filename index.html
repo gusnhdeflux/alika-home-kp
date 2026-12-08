@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta name="description" content="Коммерческое предложение для Alika Home по аналитике продаж трёх салонов в Битрикс24.">
+  <meta name="description" content="Предложение для Alika Home: прибыль по заказам и причины отказов в Битрикс24, ИИ-агент для консультаций и пилот в одном салоне.">
   <title>Alika Home · Коммерческое предложение</title>
   <link rel="stylesheet" href="assets/montserrat.css">
   <link rel="stylesheet" href="assets/manrope.css">
@@ -17,7 +17,7 @@
       <a class="wordmark" href="#overview">Alika<span>Home</span></a>
       <nav aria-label="Навигация по предложению">
         <a href="#reports">Отчёты</a>
-        <a href="#assistant">ИИ-консультант</a>
+        <a href="#assistant">ИИ-агент</a>
         <a href="#pilot">Пилот</a>
       </nav>
     </div>
@@ -27,10 +27,15 @@
     <section class="slide" aria-labelledby="headline">
       <div class="intro">
         <p class="section-note">Коммерческое предложение</p>
-        <h1 id="headline">Продажи и прибыль трёх салонов</h1>
-        <p class="intro-copy">Свяжем Битрикс24 с продажами, остатками и расходами Alika Home.</p>
+        <h1 id="headline">Прибыль по заказам трёх салонов</h1>
+        <p class="intro-copy">Предлагаю связать сделки в Битрикс24 с каталогом, остатками и расходами Alika Home.</p>
+        <ul class="intro-points">
+          <li>Какие модели приносят больше прибыли</li>
+          <li>Почему клиенты отказываются от заказа</li>
+          <li>Кому менеджеру пора перезвонить</li>
+        </ul>
         <a class="primary" href="#order" data-dialog="calculation">Посмотреть расчёт заказа</a>
-        <p class="takeaway">Сравнивайте прибыль по моделям с учётом расходов на заказ.</p>
+        <p class="takeaway">ИИ-агент ответит клиенту в чате, подберёт мебель и передаст запрос менеджеру.</p>
       </div>
 
       <div class="bento">
@@ -44,7 +49,7 @@
         </article>
 
         <article class="tile funnel">
-          <h2>Где теряются заказы</h2>
+          <h2>Почему не вносят предоплату</h2>
           <ol class="steps" aria-label="Этапы продажи">
             <li>Консультация</li>
             <li>Подборка</li>
@@ -52,12 +57,12 @@
             <li>Предоплата</li>
             <li>Покупка</li>
           </ol>
-          <p>При отказах из-за долгой поставки предложим модель со склада и сравним долю предоплат.</p>
+          <p><strong>Пример.</strong> Консультаций столько же, но чаще отказываются со словами «долго ждать». Предложим похожий диван со склада и проверим, чаще ли клиенты вносят предоплату.</p>
         </article>
 
         <article class="tile repeat">
-          <h2>Кому предложить допродажу</h2>
-          <p>Менеджер увидит, кто купил кровать без тумб, какой цвет выбрал и есть ли подходящая пара в наличии.</p>
+          <h2>Кому предложить мебель в пару</h2>
+          <p><strong>Пример.</strong> Клиент купил кровать без тумб. В карточке заказа менеджер увидит серию и цвет и сможет предложить подходящую пару, если она есть в наличии.</p>
         </article>
       </div>
     </section>
@@ -65,10 +70,10 @@
     <details class="reports" id="reports">
       <summary><span>Отчёты для руководителя</span><span class="toggle" aria-hidden="true"></span></summary>
       <div class="report-grid">
-        <article><h3>Продажи и воронка</h3><p>Продажи по салонам, моделям и периодам. Средний чек новых и постоянных клиентов. Доля предоплат по обращениям с сайта и визитам с улицы.</p></article>
-        <article><h3>Деньги и прибыль</h3><p>Выручка, поступления, возвраты и прибыль по товарам, салонам и каналам. За месяц учитываем аренду, зарплаты и рекламу.</p></article>
-        <article><h3>Открытые расчёты</h3><p>Кому отправили предложение, на какую сумму, кто и когда должен связаться.</p></article>
-        <article><h3>Причины отказа</h3><p>Частые причины с цитатами из переписок. По ним видно, какие образцы и альтернативы стоит предложить.</p></article>
+        <article><h3>Где покупают чаще</h3><p>По каждому салону видно, сколько консультаций дошло до покупки. Можно сравнить визиты с улицы и обращения с сайта, а также средний чек новых и постоянных клиентов.</p></article>
+        <article><h3>Сколько денег осталось</h3><p>Отдельно видны сумма заказа, предоплата, доплата, возврат и прибыль. В отчёте за месяц учитываем аренду, зарплаты и рекламу.</p></article>
+        <article><h3>Кому перезвонить сегодня</h3><p>Список клиентов, которым отправили расчёт. Рядом сумма заказа, имя менеджера и дата следующего контакта.</p></article>
+        <article><h3>Из-за чего отказались</h3><p>«Нет нужной ткани», «диван слишком широкий», «долго ждать». У каждой причины есть исходная фраза клиента.</p></article>
       </div>
     </details>
 
@@ -78,42 +83,45 @@
 
     <section class="assistant-slide" id="assistant" aria-labelledby="assistant-title">
       <header class="assistant-heading">
-        <h2 id="assistant-title">От сообщения клиента до визита в салон</h2>
+        <div>
+          <h2 id="assistant-title">Что делает ИИ-агент в чате</h2>
+          <p class="intro-copy">Это автоматический консультант. Он уточняет запрос, берёт цены и остатки из данных Alika Home, отправляет подборку и сохраняет разговор в Битрикс24.</p>
+        </div>
         <div class="availability">
           <strong>24<span>/</span>7</strong>
-          <p>ИИ-консультант отвечает на вопросы о ценах и наличии и предлагает время визита.</p>
+          <p>Отвечает ночью и в выходные. Вопрос, который нужно уточнить у фабрики, передаёт менеджеру.</p>
         </div>
       </header>
 
       <ol class="journey" aria-label="От обращения клиента до записи в Битрикс24">
         <li class="journey-card chat-stage">
-          <h3>Чат с клиентом</h3>
+          <h3>Уточняет запрос</h3>
           <div class="phone">
-            <header><strong>Alika Home</strong><small>Воскресенье, вечер</small></header>
+            <header><strong>Пример переписки</strong><small>Воскресенье, вечер</small></header>
             <p class="bubble incoming">Нужен светлый диван до 230&nbsp;см. Бюджет 200&nbsp;000&nbsp;₽. Что есть в Каспийске?</p>
-            <p class="bubble outgoing">Нужно ли спальное место?</p>
+            <p class="bubble outgoing">Нужно спальное место? Подберу варианты до 230&nbsp;см и проверю, какие образцы можно посмотреть в Каспийске.</p>
           </div>
         </li>
 
         <li class="journey-card selection-stage" id="selection">
-          <h3>PDF-подборка</h3>
+          <h3>Отправляет подборку в PDF</h3>
           <div class="selection-image">
             <img src="assets/selection-sofa.jpg" alt="Светлый модульный диван в интерьере, иллюстрация к примеру подборки" loading="lazy" width="1200" height="800">
           </div>
           <div class="selection-footer">
-            <p>Фотографии, обивка, размеры, цена комплектации и адрес салона в одном файле.</p>
-            <a class="sample-link" href="#selection" data-dialog="selection-preview">Открыть пример</a>
+            <p>У каждой модели есть фото, размеры, цена выбранной комплектации и статус: на стенде, на складе или под заказ.</p>
+            <a class="sample-link" href="#selection" data-dialog="selection-preview">Посмотреть карточку из подборки</a>
           </div>
         </li>
 
         <li class="journey-card crm-stage">
-          <h3>Сделка в Битрикс24</h3>
+          <h3>Ставит задачу в Битрикс24</h3>
           <div class="crm-record">
             <dl>
-              <div><dt>Статус</dt><dd>Подборка отправлена</dd></div>
+              <div><dt>Статус</dt><dd>Подборка отправлена, визит пока не назначен</dd></div>
             </dl>
             <blockquote>«Хочу увидеть ткань вживую»</blockquote>
-            <div class="next-action"><strong>Задача менеджера</strong><p>Проверить наличие образца и согласовать визит.</p></div>
+            <div class="next-action"><strong>Задача менеджера</strong><p>Проверить образец в Каспийске, подготовить светлую ткань и предложить время визита.</p></div>
           </div>
         </li>
       </ol>
@@ -121,8 +129,8 @@
       <details class="reports assistant-report">
         <summary><span>Отчёт по консультациям</span><span class="toggle" aria-hidden="true"></span></summary>
         <div class="assistant-report-copy">
-          <p>В сделке остаются запрос, бюджет, предложенные модели и договорённости. Вопросы к фабрике получает менеджер. Статус оплаты берём из Битрикс24.</p>
-          <p>В сводке видны визиты, предоплаты и сделки, требующие внимания. Частые причины отказа подкреплены цитатами из переписок.</p>
+          <p>К утру менеджер видит, какой диван выбрал клиент, какой был бюджет и что обещали сделать дальше. Переписка и отправленный файл лежат в сделке.</p>
+          <p>Руководитель видит, сколько чатов дошло до визита и предоплаты. Причину отказа можно сверить с перепиской, статус оплаты берём из Битрикс24.</p>
         </div>
       </details>
     </section>
@@ -131,23 +139,24 @@
       <div class="pilot-top">
         <div class="pilot-plan">
           <h2 id="pilot-title">Пилот в одном салоне</h2>
-          <p class="pilot-scope">Начнём с категории «Диваны».</p>
+          <p class="pilot-scope">Предлагаю начать с категории «Диваны» и проверить работу на заказах одного салона.</p>
           <ol class="pilot-steps">
-            <li><span>1</span><div><h3>Оценим прибыль по моделям</h3><p>По истории продаж выберем комплект для теста.</p></div></li>
-            <li><span>2</span><div><h3>Подключим ИИ-подборки</h3><p>Проверим предложение «диван + пуф Saloni Bon Bon».</p></div></li>
-            <li><span>3</span><div><h3>Сравним показатели</h3><p>По итогам решим, стоит ли запускать пилот в других салонах.</p></div></li>
+            <li><span>1</span><div><h3>Посчитаем прибыль на прошлых заказах</h3><p>Возьмём сделки по диванам, оплаты и расходы по заказам одного салона.</p></div></li>
+            <li><span>2</span><div><h3>Подключим агента к чату и Битрикс24</h3><p>Он будет готовить подборки диванов. В том же салоне проверим предложение «диван + пуф Saloni Bon Bon».</p></div></li>
+            <li><span>3</span><div><h3>Решим, стоит ли запускать на всю сеть</h3><p>Покажем отчёт до и после. По нему решим, подключать ли ещё два салона.</p></div></li>
           </ol>
           <a class="pilot-contact" href="https://t.me/generationeon?text=%D0%94%D0%B6%D0%B0%D0%BC%D0%B0%D0%BB%2C%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D0%BB%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20Alika%20Home.%20%D0%A5%D0%BE%D1%82%D0%B8%D0%BC%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%B8%D0%BB%D0%BE%D1%82%20%D0%B2%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%BC%20%D1%81%D0%B0%D0%BB%D0%BE%D0%BD%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8%20%C2%AB%D0%94%D0%B8%D0%B2%D0%B0%D0%BD%D1%8B%C2%BB." target="_blank" rel="noopener">Обсудить пилот в Telegram <span aria-hidden="true">↗</span></a>
+          <p class="pilot-next">На встрече выберем салон и проверим, какие данные уже есть в Битрикс24.</p>
         </div>
 
         <article class="upsell" aria-labelledby="upsell-title">
           <header class="upsell-heading">
             <p class="upsell-note">Условный расчёт</p>
             <h3 id="upsell-title">Когда выгодна скидка на пуф</h3>
-            <p class="threshold"><strong>8 <small>из</small> 100</strong><span>покупателей диванов должны докупить <a href="https://alikahome.ru/p/998/" target="_blank" rel="noopener">пуф Saloni Bon Bon</a></span></p>
+            <p class="threshold"><strong>8 <small>из</small> 100</strong><span>покупателей диванов должны взять <a href="https://alikahome.ru/p/998/" target="_blank" rel="noopener">пуф Saloni Bon Bon</a>, чтобы скидка принесла больше прибыли.</span></p>
             <img src="assets/pilot-pouf.png" alt="Иллюстрация круглого пуфа" width="420" height="420" loading="lazy">
           </header>
-          <p class="upsell-formula">72&nbsp;000&nbsp;₽ − 48&nbsp;000&nbsp;₽ расходов − 8&nbsp;000&nbsp;₽ скидки = <strong>16&nbsp;000&nbsp;₽ с пуфа</strong>.</p>
+          <p class="upsell-formula">Без скидки из 100 покупателей диванов пятеро берут пуф. При скидке 8&nbsp;000&nbsp;₽ прибыль с одного пуфа снижается с 24&nbsp;000 до 16&nbsp;000&nbsp;₽.</p>
           <div class="comparison">
             <div class="compare-row">
               <span>Без скидки <small>5 × 24 000 ₽</small></span><strong>120 000 ₽</strong>
@@ -197,15 +206,16 @@
     <form method="dialog">
       <button class="close" aria-label="Закрыть пример подборки" autofocus>×</button>
     </form>
-    <p class="section-note">Пример PDF-подборки</p>
+    <p class="section-note">Пример карточки с условными данными</p>
     <h2 id="selection-title">Светлый диван для просмотра в Каспийске</h2>
     <img src="assets/selection-sofa.jpg" alt="Иллюстрация светлого модульного дивана в интерьере" loading="lazy" width="1200" height="800">
     <dl class="breakdown">
-      <div><dt>Запрос по ширине</dt><dd>до 230 см</dd></div>
-      <div><dt>Бюджет клиента</dt><dd>до 200 000 ₽</dd></div>
-      <div><dt>Обивка</dt><dd>Светлая ткань</dd></div>
+      <div><dt>Ширина дивана</dt><dd>225 см</dd></div>
+      <div><dt>Цена в светлой ткани</dt><dd>189 000 ₽</dd></div>
+      <div><dt>Образец для просмотра</dt><dd>Салон в Каспийске</dd></div>
+      <div><dt>Подходящая обивка</dt><dd>Светлая ткань на выбор</dd></div>
     </dl>
-    <p class="calc-note">В рабочей подборке агент укажет модели из каталога, цену выбранной комплектации, наличие и адрес салона с образцом.</p>
+    <p class="calc-note">В рабочей подборке агент берёт цену и наличие из учёта, а в карточке указывает адрес салона с образцом.</p>
   </dialog>
 </body>
 </html>

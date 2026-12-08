@@ -56,6 +56,8 @@ h1 {
   line-height: 1.07;
 }
 .intro-copy { max-width: 39ch; margin-top: 25px; font-size: 18px; line-height: 1.58; color: var(--muted); }
+.intro-points { display: grid; gap: 7px; padding-left: 1em; margin: 15px 0 0; font-size: 15px; font-weight: 630; line-height: 1.4; }
+.intro-points li::marker { color: var(--accent); }
 .primary {
   display: inline-flex;
   align-items: center;
@@ -144,6 +146,7 @@ dialog .section-note { margin-right: 35px; }
   line-height: 1.08;
   letter-spacing: -.048em;
 }
+.assistant-heading .intro-copy { max-width: 59ch; margin-top: 15px; }
 .availability { padding: 2px 0; }
 .availability strong { display: block; font: 760 clamp(48px, 5vw, 73px)/.95 var(--display); letter-spacing: -.045em; color: var(--accent-dark); }
 .availability strong span { color: #b66b7b; margin-inline: .04em; font-weight: 530; }
@@ -206,6 +209,7 @@ dialog .section-note { margin-right: 35px; }
 .pilot-contact span { font-size: 22px; line-height: 1; }
 .pilot-contact:hover, .pilot-contact:active { background: #ffdae4; }
 .pilot-contact:focus-visible { outline-color: #ffcfdb; }
+.pilot-next { max-width: 42ch; margin-top: 12px; color: #f7dce3; font-size: 14px; line-height: 1.48; }
 
 .upsell { overflow: hidden; min-width: 0; padding: clamp(20px, 3vw, 43px); border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
 .upsell-heading { position: relative; min-height: 151px; padding-right: min(28%, 124px); isolation: isolate; }

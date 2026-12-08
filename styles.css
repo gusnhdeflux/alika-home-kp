@@ -197,7 +197,26 @@ dialog .section-note { margin-right: 35px; }
 .next-action strong { color: var(--accent-dark); font: 780 15px/1.25 var(--display); }
 .next-action p { margin-top: 5px; font-size: 14px; line-height: 1.5; }
 .next-action { padding: 13px 15px; border-radius: 10px; background: var(--rose); }
-.selection-dialog .breakdown { margin-top: 9px; }
+.selection-dialog { width: min(840px, calc(100% - 28px)); }
+.selection-dialog h2 { margin-top: 8px; }
+.selection-request { margin-top: 8px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.selection-preview-grid { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); align-items: start; gap: 16px; margin-top: 20px; }
+.selection-photo { position: relative; overflow: hidden; margin: 0; border-radius: 12px; }
+.selection-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1.66; object-fit: cover; object-position: center 63%; }
+.selection-photo figcaption { position: absolute; bottom: 8px; left: 8px; padding: 5px 8px; border-radius: 6px; background: #fff; color: var(--ink); font-size: 12px; }
+.selection-specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; min-width: 0; margin: 0; }
+.selection-specs div { min-width: 0; padding: 11px; border: 1px solid var(--line); border-radius: 10px; }
+.selection-specs div:first-child { border-color: #ebd4da; background: var(--rose); }
+.selection-specs dt { font-size: 13px; color: var(--muted); line-height: 1.35; }
+.selection-specs dd { margin: 5px 0 0; font: 780 clamp(16px, 2vw, 23px)/1.1 var(--display); letter-spacing: -.025em; }
+.selection-specs div:first-child dd { color: var(--accent-dark); }
+.selection-visit { margin-top: 18px; padding-top: 13px; border-top: 1px solid var(--line); }
+.selection-visit p { color: var(--muted); font-size: 14px; line-height: 1.5; }
+.selection-visit p strong { color: var(--ink); }
+@media (max-width: 660px) {
+  .selection-preview-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 15px; }
+  .selection-photo img { aspect-ratio: 1.9; }
+}
 
 .analytics, .pilot-slide { margin-top: clamp(76px, 9vw, 130px); }
 .analytics-heading, .analytics-grid, .finance-content { display: grid; grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 43px); }

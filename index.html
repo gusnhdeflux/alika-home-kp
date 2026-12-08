@@ -31,8 +31,8 @@
           <p class="section-note">Коммерческое предложение для Alika Home</p>
           <h1 id="assistant-title">ИИ-агент <span>в чате салона</span></h1>
           <p class="intro-copy">Агент отвечает покупателю в чате, подбирает мебель из каталога и отправляет подборку в PDF. Менеджер получает итог разговора и задачу в Битрикс24.</p>
-          <a class="primary" href="#selection" data-dialog="selection-preview">Посмотреть пример подборки</a>
-          <p class="takeaway">Руководитель видит, какие чаты привели к визиту и заказу и где клиент ждёт ответа.</p>
+          <a class="primary" href="#selection" data-dialog="selection-preview" aria-haspopup="dialog" aria-describedby="selection-contents">Посмотреть карточку дивана</a>
+          <p class="takeaway" id="selection-contents">Так покупатель увидит фото, цену, размеры и наличие.</p>
         </div>
         <div class="assistant-visual">
           <img src="assets/chat-showroom.jpg" alt="Светлый диван в мебельном шоуруме" fetchpriority="high" width="1500" height="1000">
@@ -56,11 +56,11 @@
         <li class="journey-card selection-stage" id="selection">
           <h3>Отправляет подборку в PDF</h3>
           <div class="selection-image">
-            <img src="assets/selection-sofa.jpg" alt="Светлый модульный диван в интерьере" width="1200" height="800">
+            <img src="assets/bon-bon-catalog.webp" alt="Мебель серии Saloni Bon Bon в интерьере" width="1100" height="734">
           </div>
           <div class="selection-footer">
             <p>Покупатель получает фото, размеры и варианты комплектации. Если цену или наличие нужно уточнить, агент передаёт вопрос менеджеру.</p>
-            <a class="sample-link" href="#selection" data-dialog="selection-preview">Посмотреть карточку из подборки</a>
+            <a class="sample-link" href="#selection" data-dialog="selection-preview" aria-haspopup="dialog">Открыть карточку Bon Bon</a>
           </div>
         </li>
 
@@ -245,17 +245,27 @@
 
   <dialog class="selection-dialog" aria-labelledby="selection-title" id="selection-preview">
     <form method="dialog">
-      <button class="close" aria-label="Закрыть пример подборки" autofocus>×</button>
+      <button class="close" aria-label="Закрыть карточку дивана" autofocus>×</button>
     </form>
-    <p class="section-note">Пример подборки</p>
-    <h2 id="selection-title">Двухместный Saloni Bon Bon</h2>
-    <dl class="breakdown">
-      <div><dt>Размеры двухместной модели</dt><dd>198 × 107 × 83 см</dd></div>
-      <div><dt>Спальное место</dt><dd>Одно</dd></div>
-      <div><dt>Комплектация</dt><dd>Под заказ</dd></div>
-    </dl>
-    <p class="calc-note">Цену выбранной обивки и салон, где можно посмотреть образец, уточняет менеджер.</p>
-    <a class="sample-link" href="https://alikahome.ru/p/1144/" target="_blank" rel="noopener">Карточка Saloni Bon Bon с фото</a>
+    <p class="section-note">Карточка из подборки покупателя</p>
+    <h2 id="selection-title">Диван Saloni Bon Bon</h2>
+    <p class="selection-request">Подходит под запрос: ширина до 230&nbsp;см, есть спальное место.</p>
+    <div class="selection-preview-grid">
+      <figure class="selection-photo">
+        <img src="assets/bon-bon-catalog.webp" alt="Мебель серии Saloni Bon Bon в интерьере" width="1100" height="734" loading="lazy">
+        <figcaption>Серия Bon Bon в интерьере</figcaption>
+      </figure>
+      <dl class="selection-specs">
+        <div><dt>Цена по каталогу</dt><dd>от 181&nbsp;300&nbsp;₽</dd></div>
+        <div><dt>Ширина</dt><dd>198&nbsp;см</dd></div>
+        <div><dt>Спальное место</dt><dd>Одно</dd></div>
+        <div><dt>Наличие</dt><dd>Под заказ</dd></div>
+      </dl>
+    </div>
+    <div class="selection-visit">
+      <p><strong>Где посмотреть?</strong> Менеджер подскажет, в каком салоне есть образец.</p>
+      <a class="sample-link" href="https://alikahome.ru/p/1144/" target="_blank" rel="noopener">Смотреть в каталоге Alika Home</a>
+    </div>
   </dialog>
 </body>
 </html>

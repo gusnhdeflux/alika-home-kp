@@ -189,11 +189,12 @@ dialog .section-note { margin-right: 35px; }
 .next-action p { margin-top: 5px; font-size: 14px; line-height: 1.5; }
 .assistant-report { margin-block: 15px 0; }
 .assistant-report-copy { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 28px; padding-block: 5px 20px; color: var(--muted); font-size: 15px; line-height: 1.55; }
-.selection-dialog img { display: block; width: 100%; height: auto; aspect-ratio: 1.85; object-fit: cover; margin-top: 17px; border-radius: 11px; }
 .selection-dialog .breakdown { margin-top: 9px; }
+.verification-sources { margin-bottom: 32px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.verification-sources a { text-decoration: underline; text-underline-offset: 3px; }
 
 .pilot-slide {
-  margin-block: clamp(76px, 9vw, 130px) 60px;
+  margin-block: clamp(76px, 9vw, 130px) 25px;
 }
 .pilot-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .93fr); gap: clamp(22px, 3vw, 44px); }
 .pilot-plan { padding: clamp(24px, 3.8vw, 54px); border-radius: var(--radius); background: var(--wine); color: #fff6f7; }
